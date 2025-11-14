@@ -62,7 +62,7 @@ cd async-price-tracker
 
 ### 2. Создайте и активируйте виртуальное окружение
 
-\`\`bash
+\`\`
 python -m venv venv
 
 # Windows
@@ -76,14 +76,14 @@ source venv/bin/activate
 
 ### 3. Установите зависимости
 
-\`\`bash
+\`\`
 pip install -r requirements.txt
 \`\`
 
 ### 4. Настройте \`.env\`
 
 Откройте \`.env\` и введите:
-\`\`env
+\`\`
 TELEGRAM_BOT_TOKEN="z"
 ADMIN_TELEGRAM_CHAT_ID=""
 \`\`
@@ -93,7 +93,7 @@ ADMIN_TELEGRAM_CHAT_ID=""
 
 ### 5. Запустите сервер
 
-\`\`bash
+\`\`
 uvicorn main:app --host 127.0.0.1 --port 8000
 \`\`
 
