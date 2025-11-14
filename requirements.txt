@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+websockets
+playwright
+httpx
+beautifulsoup4
+python-dotenv
+jinja2
